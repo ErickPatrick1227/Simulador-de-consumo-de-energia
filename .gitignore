@@ -1,0 +1,51 @@
+# Ignorar arquivos de compilação e caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.log
+*.swp
+
+# Ignorar ambientes virtuais
+venv/
+.env/
+.venv/
+
+# Arquivos de IDEs
+.vscode/          
+.idea/           
+
+# Matplotlib - Ignorar arquivos de gráficos temporários
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.svg
+
+# Flet - Ignorar arquivos temporários
+*.fltr
+.flet/
+
+# Arquivos de configuração do sistema
+.DS_Store         
+Thumbs.db        
+
+# Ignorar arquivos de dependências, caso não use o `requirements.txt`
+*.egg-info/
+dist/
+build/
+*.tar.gz
+
+# Ignorar arquivos temporários de editores
+*.sublime-workspace
+*.sublime-project
+
+# Ignorar arquivos de backup de editores (Ex: VSCode)
+*.bak
+*.swp
+
+# Arquivos temporários criados por extensões do VSCode (ex: Python, Jupyter, etc.)
+.vscode-test/
+.history/
+*.code-workspace
